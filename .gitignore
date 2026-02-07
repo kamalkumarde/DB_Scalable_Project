@@ -1,0 +1,81 @@
+# ====================================================================
+# TERRAFORM
+# ====================================================================
+# Local .terraform directory (contains provider binaries)
+.terraform/
+
+# Terraform state files (SENSITIVE: contains plain-text secrets)
+*.tfstate
+*.tfstate.*
+
+# Variables files (SENSITIVE: contains your specific values)
+*.tfvars
+*.tfvars.json
+
+# Crash logs and overrides
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI configuration
+.terraformrc
+terraform.rc
+
+# ====================================================================
+# GOOGLE CLOUD SDK
+# ====================================================================
+# Never upload your local CLI credentials or configuration
+.gcloud/
+adc.json
+credentials.json
+key.json
+legacy_credentials/
+access_tokens.db
+
+# ====================================================================
+# PYTHON & ANACONDA
+# ====================================================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment files
+.env
+.venv
+env/
+venv/
+bin/
+lib/
+# Anaconda-specific folders
+conda-meta/
+.conda/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# ====================================================================
+# OPERATING SYSTEM (macOS)
+# ====================================================================
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Icon must end with two spaces and a dollar sign to be ignored correctly
+Icon?  
+
+# Thumbnails
+._*
+
+# ====================================================================
+# LOGS AND TEMPORARY FILES
+# ====================================================================
+*.log
+*.tmp
+*.bak
+*.swp
